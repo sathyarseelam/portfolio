@@ -30,9 +30,8 @@ Push to GitHub, import the repo in Vercel (framework: Vite). `vercel.json` handl
 | Count-up metrics | `src/components/CountUp.jsx` |
 | Sticky nav + progress bar + section highlight | `src/components/Nav.jsx` |
 | Stacking cards (CSS sticky), card hover | `.stack-item`, `.card` in `styles.css` |
-| Sticky split-screen | `Approach` in `Home.jsx`, `.split` in `styles.css` |
 | Image expand + parallax (GSAP ScrollTrigger) | `src/components/ExpandFrame.jsx` |
-| Horizontal gallery (native scroll-snap) | `src/components/Gallery.jsx` |
+| Campaign gallery (responsive grid, no sideways scrolling) | `src/components/Gallery.jsx` |
 | Page transitions | `src/App.jsx`, `PageTransition.jsx` |
 | Sticky case-study nav | `src/pages/Case.jsx` |
 

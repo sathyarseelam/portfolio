@@ -6,7 +6,7 @@ import CountUp from '../components/CountUp.jsx'
 import Art from '../components/Art.jsx'
 import ExpandFrame from '../components/ExpandFrame.jsx'
 import Contact from '../components/Contact.jsx'
-import { profile, metrics, interests, perspectives, cases, moreProjects, experience } from '../data.js'
+import { profile, metrics, cases, moreProjects, experience } from '../data.js'
 
 const ease = [0.22, 1, 0.36, 1]
 
@@ -67,45 +67,12 @@ function Metrics() {
   )
 }
 
-function Approach() {
-  return (
-    <section id="approach" className="section">
-      <div className="wrap split">
-        <div className="sticky">
-          <Reveal as="p" className="eyebrow">Approach</Reveal>
-          <SplitHeading as="h2" className="display h2" text="Three perspectives, one way of working." />
-          <Reveal as="p" className="lead">
-            Operating, building, and engineering are usually treated as separate careers. I try to use all three at once.
-          </Reveal>
-          <Reveal>
-            <ul className="chips" aria-label="Interests">
-              {interests.map((i) => <li key={i} className="tag">{i}</li>)}
-            </ul>
-          </Reveal>
-        </div>
-        <div className="focus-list">
-          {perspectives.map((p, i) => (
-            <Reveal key={p.title} className="focus-item">
-              <div className="focus-art"><Art tone={p.tone} seed={i + 11} label="Decorative artwork" /></div>
-              <h3>{p.title}</h3>
-              <p>{p.body}</p>
-            </Reveal>
-          ))}
-        </div>
-      </div>
-    </section>
-  )
-}
-
 function Work() {
   return (
     <section id="work" className="section">
       <div className="wrap">
-        <Reveal as="p" className="eyebrow">Selected work</Reveal>
-        <SplitHeading as="h2" className="display h2" text="Case studies" />
-        <Reveal as="p" className="lead" >
-          Four stories about growing a business, shipping a product, running programs, and leading a team.
-        </Reveal>
+        <Reveal as="p" className="eyebrow">Featured</Reveal>
+        <SplitHeading as="h2" className="display h2" text="My Work" />
         <ul className="stack" style={{ marginTop: 'clamp(32px, 5vw, 64px)' }}>
           {cases.map((c, i) => (
             <li className="stack-item" style={{ '--i': i }} key={c.slug}>
@@ -115,12 +82,12 @@ function Work() {
                 </div>
                 <div className="card-body">
                   <div>
-                    <div className="card-meta"><span>{c.kind}</span><span>{c.period || c.setting.split(',')[0]}</span></div>
+                    <div className="card-meta"><span>{c.kind}</span><span>{c.meta}</span></div>
                     <h3>{c.short}</h3>
                     <p className="blurb">{c.blurb}</p>
                     <ul className="tags">{c.tags.map((t) => <li className="tag" key={t}>{t}</li>)}</ul>
                   </div>
-                  <span className="more">Read the case study <span className="arrow" aria-hidden="true">→</span></span>
+                  <span className="more">Read more <span className="arrow" aria-hidden="true">→</span></span>
                 </div>
               </Link>
             </li>
@@ -202,7 +169,6 @@ export default function Home() {
       <section className="photo-band wrap" aria-label="Photograph">
         <ExpandFrame tone="clay" seed={21} alt="" label="Photo placeholder · add a photo in data.js" />
       </section>
-      <Approach />
       <More />
       <Experience />
       <Contact />

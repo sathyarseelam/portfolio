@@ -5,7 +5,6 @@ import { profile } from '../data.js'
 
 const items = [
   { id: 'work', label: 'Work' },
-  { id: 'approach', label: 'Approach', hideSm: true },
   { id: 'experience', label: 'Experience' },
   { id: 'contact', label: 'Contact' },
 ]
@@ -51,7 +50,7 @@ export default function Nav() {
         <nav aria-label="Primary">
           <ul>
             {items.map((it) => (
-              <li key={it.id} className={it.hideSm ? 'hide-sm' : undefined}>
+              <li key={it.id}>
                 <a
                   className={`link ${active === it.id ? 'active' : ''}`}
                   href={`/#${it.id}`}

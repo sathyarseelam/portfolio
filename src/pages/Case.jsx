@@ -53,7 +53,7 @@ function Block({ b }) {
       return (
         <Reveal className="gallery-block">
           <p className="list-title">Seasonal campaigns</p>
-          <Gallery inline items={gallery} label="Seasonal campaign gallery" />
+          <Gallery items={gallery} label="Seasonal campaign gallery" />
         </Reveal>
       )
     default:
@@ -87,7 +87,7 @@ export default function Case() {
   if (!c) {
     return (
       <div className="wrap section">
-        <h1 className="display h2">Case study not found</h1>
+        <h1 className="display h2">Page not found</h1>
         <p style={{ marginTop: 24 }}><Link className="btn solid" to="/">Back home</Link></p>
       </div>
     )
@@ -98,14 +98,14 @@ export default function Case() {
     <>
       <article>
         <header className="case-hero wrap">
-          <Link to="/" className="back">← All work</Link>
+          <Link to="/" className="back">← My Work</Link>
           <p className="eyebrow">{c.kind}</p>
           <SplitHeading as="h1" immediate className="display case-title" text={c.title} />
           <p className="lead" style={{ marginTop: 24 }}>{c.summary}</p>
           <dl className="case-facts">
             <div><dt>Role</dt><dd>{c.role}</dd></div>
             {c.period && <div><dt>Timeframe</dt><dd>{c.period}</dd></div>}
-            <div><dt>Setting</dt><dd>{c.setting}</dd></div>
+            <div><dt>Organization</dt><dd>{c.organization}</dd></div>
           </dl>
         </header>
 
@@ -143,7 +143,7 @@ export default function Case() {
         </div>
 
         <Link to={`/work/${next.slug}`} className="next wrap">
-          <p className="eyebrow">Next case study</p>
+          <p className="eyebrow">Next up</p>
           <p className="display">{next.short} →</p>
         </Link>
       </article>

@@ -33,48 +33,23 @@ export const metrics = [
   { value: 20, prefix: '~', suffix: '%', label: 'THub revenue growth in 18 months', note: 'Business-wide, a team result' },
 ]
 
-export const interests = [
-  'Entrepreneurship', 'Product management & marketing', 'Growth & go-to-market',
-  'AI & business automation', 'Strategic partnerships', 'Government technology', 'Emerging technology',
-]
-
-export const perspectives = [
-  {
-    title: 'The operator',
-    body:
-      'Customers, revenue, expenses, pricing, marketing, and the day-to-day. I’ve seen how those pieces affect each other firsthand at THub Cafe.',
-    tone: 'clay',
-  },
-  {
-    title: 'The product builder',
-    body:
-      'Taking an idea from problem to launch to adoption, from Calendarize and VoteSmart to the nonprofit projects Blueprint ships.',
-    tone: 'sage',
-  },
-  {
-    title: 'The engineer',
-    body:
-      'I understand how the technology works and can build solutions myself, from C#/.NET microservices at Docusign to Python and FastAPI products and enterprise software at Sandia.',
-    tone: 'ink',
-  },
-]
-
-// ─── Featured case studies ───────────────────────────────────────────────────
+// ─── Featured work ───────────────────────────────────────────────────
 // Section `blocks` types: p | list (ordered?) | callout | stats | tools | gallery
 export const cases = [
   {
     slug: 'thub-cafe',
-    title: 'Helping a Family Café Grow From One Location to Two',
+    title: 'Helping My Family Café Grow From One Location to Three',
     short: 'THub Cafe',
     kind: 'Strategy · Growth · Operations',
     categories: ['Strategy', 'Market entry', 'Product marketing', 'Financial analysis', 'AI adoption'],
     period: '2022 — Present',
-    role: 'Strategy & Operations Lead',
-    setting: 'Mountain House & Berkeley, CA',
+    role: 'Business Growth, Operations, & Strategy',
+    organization: 'THub Cafe · Mountain House & Berkeley, CA',
+    meta: '2022 — Present',
     summary:
-      'A family-owned café I help run across strategy, product, marketing, finance, and technology, including the work of taking it into a second market.',
+      'A family-owned café I help run with my parents across strategy, product, marketing, finance, and technology, including the work of taking it into new markets.',
     blurb:
-      'Berkeley market entry, seasonal product launches, loyalty and growth marketing, and the systems behind a two-location café.',
+      'Berkeley market entry, seasonal product launches, loyalty and growth marketing, and the systems behind a growing café.',
     tags: ['Market entry', 'Product marketing', 'Financial analysis', 'Toast POS', 'AI adoption'],
     tone: 'clay',
     image: null,
@@ -83,10 +58,10 @@ export const cases = [
         id: 'overview',
         title: 'Overview',
         blocks: [
-          { type: 'p', text: 'THub Cafe is a family-owned food and beverage business. I’m not a founder. I work closely with the owners and take ownership of several commercial and operational functions, from menu development and marketing to financial analysis and the technology we run on.' },
+          { type: 'p', text: 'THub Cafe is a family-owned food and beverage business that I help run with my parents, who own it. I take ownership of several commercial and operational functions, from menu development and marketing to financial analysis and the technology we run on.' },
           { type: 'p', text: 'That mix has given me a close look at what operating and scaling a business actually involves, and it’s the lens I bring to everything else in this portfolio.' },
           { type: 'stats', items: [
-            { value: 2, label: 'Locations' },
+            { value: 2, label: 'Open locations' },
             { value: 15, label: 'Employees at Mountain House' },
             { value: 2000, suffix: '+', label: 'Loyalty program members' },
             { value: 20, prefix: '~', suffix: '%', label: 'Revenue growth over 18 months (business-wide)' },
@@ -98,7 +73,7 @@ export const cases = [
         title: 'Taking the business into Berkeley',
         blocks: [
           { type: 'p', text: 'Once Mountain House was established, the business set out to open in Berkeley. A second market meant new questions: who the customers are, how crowded the local competition is, what people expect to pay, what it takes to operate there, and whether a second location made financial sense.' },
-          { type: 'p', text: 'I took part in planning and executing the expansion alongside the owners and outside stakeholders, covering market research, financial modeling, the business plan, presentations, and launch planning.' },
+          { type: 'p', text: 'I took part in planning and executing the expansion alongside my parents and outside stakeholders, covering market research, financial modeling, the business plan, presentations, and launch planning.' },
           { type: 'list', title: 'What I worked on', items: [
             'Researching the Berkeley market and its competitive landscape',
             'Evaluating local demographics and demand',
@@ -108,7 +83,7 @@ export const cases = [
             'Presenting business plans and funding requests to landlords and other external stakeholders',
             'Coordinating marketing and promotional materials for the grand opening',
           ] },
-          { type: 'p', text: 'The result: the business went from one location to two, with a strategic and financial foundation for entering a new market.' },
+          { type: 'p', text: 'The result: the business went from one location to two, with a strategic and financial foundation for entering a new market. A third location, in Modesto, is now in development.' },
         ],
       },
       {
@@ -173,8 +148,9 @@ export const cases = [
     kind: 'Zero-to-one product',
     categories: ['Product management', 'AI', 'Engineering', 'Zero-to-one'],
     period: 'Jan — Jun 2025',
-    role: 'Software Developer & Project Lead, SlugAI',
-    setting: 'UC Santa Cruz',
+    role: 'Software Developer & Project Lead',
+    organization: 'SlugAI · UC Santa Cruz',
+    meta: 'Jan — Jun 2025',
     summary:
       'An AI scheduling tool that turns messy event details into calendar events, built from scratch with a six-person engineering team.',
     blurb:
@@ -241,7 +217,8 @@ export const cases = [
     categories: ['Business consulting', 'Partnerships', 'Operations', 'Growth'],
     period: null, // TODO: add your dates
     role: 'Program Manager Intern',
-    setting: 'Center for Innovation & Entrepreneurial Development (CIED), UCSC',
+    organization: 'Center for Innovation & Entrepreneurial Development (CIED), UC Santa Cruz',
+    meta: 'UC Santa Cruz',
     summary:
       'I managed a portfolio of business and technology projects that paired student teams with local small businesses.',
     blurb:
@@ -319,7 +296,8 @@ export const cases = [
     categories: ['Leadership', 'Partnerships', 'AI adoption', 'Product'],
     period: 'Nov 2024 — Present',
     role: 'President (previously VP of Operations & Software Developer)',
-    setting: 'UC Santa Cruz',
+    organization: 'UCSC Blueprint · UC Santa Cruz',
+    meta: 'Nov 2024 — Present',
     summary:
       'A student-led organization that builds software for nonprofits, and what it has taken to grow it.',
     blurb:
@@ -333,7 +311,7 @@ export const cases = [
         title: 'Background',
         blocks: [
           { type: 'p', text: 'Blueprint is a student-led technology organization that builds software for nonprofits. It exists to put technology to work for social good while giving students real engineering, design, and product experience.' },
-          { type: 'p', text: 'As President I lead about 50 members: organizational strategy, recruitment, partnerships, funding, project selection, resource allocation, and making sure products actually ship.' },
+          { type: 'p', text: 'As President this year (2026), I lead about 50 members: organizational strategy, recruitment, partnerships, funding, project selection, resource allocation, and making sure products actually ship.' },
           { type: 'stats', items: [
             { value: 50, label: 'Members' },
             { value: 150, suffix: '+', label: 'Applications, up from 100' },
@@ -427,5 +405,5 @@ export const experience = [
   { org: 'SlugAI', role: 'Software Developer & Project Lead', detail: 'Led the six-person team behind Calendarize.', period: 'Jan — Jun 2025', slug: 'calendarize' },
   { org: 'UCSC Blueprint', role: 'President', detail: 'Leads a ~50-member student organization building software for nonprofits.', period: 'Nov 2024 — Present', slug: 'ucsc-blueprint' },
   { org: 'CIED, UC Santa Cruz', role: 'Program Manager Intern', detail: 'Managed business and technology projects for 60+ local small businesses.', period: 'UC Santa Cruz', slug: 'cied' },
-  { org: 'THub Cafe', role: 'Strategy & Operations Lead', detail: 'Strategy, product, marketing, finance, and operations for a family-owned café.', period: '2022 — Present', slug: 'thub-cafe' },
+  { org: 'THub Cafe', role: 'Business Growth, Operations, & Strategy', detail: 'Strategy, product, marketing, finance, and operations for a family-owned café.', period: '2022 — Present', slug: 'thub-cafe' },
 ]
